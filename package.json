@@ -39,7 +39,7 @@
     "prettier": "./node_modules/.bin/prettier --write \"src/**/*.{ts,tsx}\""
   },
   "devDependencies": {
-    "@babel/core": "7.17.9",
+    "@babel/core": "7.29.6",
     "@babel/plugin-transform-flow-strip-types": "7.16.7",
     "@babel/preset-env": "7.16.11",
     "@babel/preset-typescript": "7.16.7",
